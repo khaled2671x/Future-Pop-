@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Predictions{% endblock %}
+{% block content %}
+
+<div class="page-head">
+  <div>
+    <div class="eyebrow">Predictions · 2028 – 2032</div>
+    <h1>Population projections by governorate</h1>
+    <p class="desc">Pick a governorate to see its historical growth, its predicted growth rate, and predicted population for 2028, 2030 and 2032.</p>
+  </div>
+  <select class="input" id="govSelect"></select>
+</div>
+
+<div id="content"></div>
+
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/predictions.js') }}"></script>
+{% endblock %}

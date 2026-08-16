@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block title %}Dashboard{% endblock %}
+{% block content %}
+
+<div class="page-head">
+  <div>
+    <div class="eyebrow">Overview · 27 governorates</div>
+    <h1>National population &amp; service outlook</h1>
+    <p class="desc">A live read on Egypt's population trajectory, density, growth, and infrastructure needs — sourced directly from the underlying model.</p>
+  </div>
+</div>
+
+<div id="stats" class="grid stats"></div>
+
+<div class="grid two">
+  <div class="card">
+    <h3>Population by census year <span class="tag">National total</span></h3>
+    <div class="chart-wrap"><canvas id="popChart"></canvas></div>
+  </div>
+  <div class="card">
+    <h3>Governorates by type <span class="tag">Count of 27</span></h3>
+    <div class="chart-wrap"><canvas id="typeChart"></canvas></div>
+  </div>
+</div>
+
+<div class="grid two">
+  <div class="card">
+    <h3>Governorates by risk level <span class="tag">Density + growth combined</span></h3>
+    <div class="chart-wrap"><canvas id="riskChart"></canvas></div>
+  </div>
+  <div class="card">
+    <h3>What "risk" means <span class="tag">Classification</span></h3>
+    <div id="riskLegend" class="risk-legend"></div>
+  </div>
+</div>
+
+<div class="section-title">Projected 2026 infrastructure requirement</div>
+<div class="card">
+  <div id="servicesTotals"></div>
+</div>
+
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+{% endblock %}

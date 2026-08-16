@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}{{ gov_name or "Governorate" }}{% endblock %}
+{% block content %}
+
+<a href="{{ url_for('pages.governorates') }}" class="back-link">&larr; All governorates</a>
+<div id="content" data-slug="{{ slug }}"></div>
+
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/governorate-detail.js') }}"></script>
+{% endblock %}

@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Not found{% endblock %}
+{% block content %}
+<div class="page-head">
+  <div>
+    <div class="eyebrow">404</div>
+    <h1>Page not found</h1>
+    <p class="desc">That page doesn't exist. Head back to the <a href="{{ url_for('pages.dashboard') }}">dashboard</a>.</p>
+  </div>
+</div>
+{% endblock %}

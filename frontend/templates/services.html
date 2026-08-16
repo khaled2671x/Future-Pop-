@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Services{% endblock %}
+{% block content %}
+
+<div class="page-head">
+  <div>
+    <div class="eyebrow">Required infrastructure · 2026 population</div>
+    <h1>Services by governorate</h1>
+    <p class="desc">Schools, hospitals, police stations, ambulances, and fire stations required, based on each governorate's population and type-specific service ratio.</p>
+  </div>
+  <select class="input" id="govSelect"></select>
+</div>
+
+<div id="content"></div>
+
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/services.js') }}"></script>
+{% endblock %}

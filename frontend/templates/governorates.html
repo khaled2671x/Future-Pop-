@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}Governorates{% endblock %}
+{% block content %}
+
+<div class="page-head">
+  <div>
+    <div class="eyebrow">All governorates</div>
+    <h1>Browse the governorates</h1>
+    <p class="desc">Search, filter by type, and switch between card and table views. Click any governorate to see its full history and predictions.</p>
+  </div>
+  <div class="view-toggle">
+    <button class="chip active" data-view="cards">Cards</button>
+    <button class="chip" data-view="table">Table</button>
+  </div>
+</div>
+
+<div class="toolbar">
+  <input class="input search" id="search" type="text" placeholder="Search by name or capital…" />
+  <div class="chip-group" id="typeFilters">
+    <button class="chip active" data-type="all">All types</button>
+    <button class="chip" data-type="Urban">Urban</button>
+    <button class="chip" data-type="Rural">Rural</button>
+    <button class="chip" data-type="Mixed">Mixed</button>
+    <button class="chip" data-type="Border">Border</button>
+  </div>
+</div>
+
+<div id="content"></div>
+
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/governorates.js') }}"></script>
+{% endblock %}
